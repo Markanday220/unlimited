@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap');
+
+@import "tailwindcss";
+
+@layer base {
+  * {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply antialiased;
+    background-color: #FAF7F0;
+    color: #2C2C2C;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    color: #2C2C2C;
+  }
+  
+  /* Ensure all text has proper visibility */
+  p, span, div, a, label, input, textarea, select {
+    color: inherit;
+  }
+  
+  /* Force proper contrast for light backgrounds */
+  .bg-white *, .bg-warm-cream *, .bg-cream *, .bg-beige * {
+    color: #2C2C2C;
+  }
+  
+  /* Force proper contrast for dark backgrounds */
+  .bg-charcoal * {
+    color: #FFFFFF;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .glass-effect {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  .luxury-shadow {
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+  }
+  
+  .hover-lift {
+    transition: transform 0.5s;
+  }
+  
+  .hover-lift:hover {
+    transform: translateY(-8px);
+  }
+}
